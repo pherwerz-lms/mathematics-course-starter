@@ -1,0 +1,12 @@
+# Start: docker compose up -d      Address: docker compose logs notebook      Stop: docker compose down
+name: maths-course
+services:
+  notebook:
+    build: .
+    image: notebook-data:2
+    user: "${MY_UID:-1000}:${MY_GID:-1000}"
+    ports:
+      - "127.0.0.1:8888:8888"
+    volumes:
+      - .:/course
+      - ./data:/course/data:ro
