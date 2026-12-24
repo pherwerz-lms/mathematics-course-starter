@@ -14,3 +14,7 @@ These files belong to the course "Mathematics for machine learning" by pherwerz.
 Keep your own notebooks in this folder, beside `compose.yaml`. The lesson "Setting up: the notebook, and NumPy again" explains each step.
 
 All data are made up for the course. No row is a measurement.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
